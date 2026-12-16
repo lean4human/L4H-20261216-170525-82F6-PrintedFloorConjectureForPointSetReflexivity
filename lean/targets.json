@@ -12,24 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b2244052a8725b12fcfa44489e4197ee5b9f1c59d190e227f27dd5c1e02c247b",
-      "source": {
-        "revision": "061cbf493be99928764f39598daacc4599938cf7",
-        "path": "README.md",
-        "sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63",
-        "authors": [
-          "Esther M. Arkin",
-          "Sándor P. Fekete",
-          "Ferran Hurtado",
-          "Joseph S. B. Mitchell",
-          "Marc Noy",
-          "Vera Sacristán",
-          "Saurabh Sethia"
-        ],
-        "locator": "Problem 66, Partial and Related Results, printed equality",
-        "prior_credit": "Arkin and coauthors print this equality in Conjecture 3.4. Their own Lemma 3.2 contradicts it at six points. Ackerman, Aichholzer and Keszegh explicitly revise it. The Lean target retains the printed assertion for disproof."
-      },
       "reading": {
         "en": {
           "statement": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it.",
@@ -41,7 +23,49 @@
           "title": "点集最小反角数的下取整猜想原式",
           "value": "六点反例区分了原等式和后来的上下取整区间。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At three points the minimum is zero. The successor wraps around, so both turns incident to the closing edge are counted. General position rules out contacts of a vertex with a nonincident edge.",
+        "correspondence": {
+          "conclusion": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it.",
+          "correspondence": "For example take the origin and the five points (20,0), (0,20), (10,1), (9,9) and (1,10). With the origin fixed first, direct enumeration gives seventy-six crossing orders, forty-two with two reflex vertices and two with three. This falsifies the upper half.",
+          "definitions": "A permutation gives the polygon in cyclic order. Disjoint open edges suffice by general position. The signed area has the sign of the orientation. A turn of opposite sign is reflex. Reversing the order reverses both signs. An upper bound gives one admissible order for every placement. A lower bound exhibits a placement with an admissible order and tests all admissible orders on it.",
+          "hypotheses": "Let $S$ consist of $n\\ge 3$ distinct points of the real plane with no three collinear. A polygonalization is a simple closed polygon visiting each point exactly once and no others as vertices. A reflex vertex has interior angle greater than $\\pi$. Let $\\rho(S)$ minimize the number of reflex vertices over these polygons and $\\rho(n)$ maximize this minimum over all such sets.",
+          "reviewer": "site-review-dHV82fLRQxgpQ71W7MNdNjCyGWWrW9mnKFM9OmA1K-M",
+          "scope": "This is the equality printed in Conjecture 3.4. The later interval conjecture is separate. Lemma 3.2 forces two reflex vertices when there are six points, while the floor is one.",
+          "source_statement": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it."
+        },
+        "dependencies": "Real coordinates, open segments, permutations and the signed shoelace sum.",
+        "domains": "Finite sets of at least three points in the real plane, with injective labels and nonzero determinants for all distinct triples.",
+        "evidence": {
+          "audit_sha256": "4d07bb80330fed3e1d1cada44fdfcba11dcb7335091e04f8644cd992b2d31165",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4a8343926a776f3b18d149c866504649603ed5949e1df4d4fc8b81772413bc61"
+        },
+        "nonvacuity": "Distinct points on a parabola give examples at every size. Radial order about a generic interior point gives a simple polygon since the successive angular gaps are below a half turn.",
+        "preparer": "site-publication-061cbf493be99928764f39598daacc4599938cf7",
+        "reviewer": "site-review-dHV82fLRQxgpQ71W7MNdNjCyGWWrW9mnKFM9OmA1K-M",
+        "source_sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63",
+        "target_digest": "b2244052a8725b12fcfa44489e4197ee5b9f1c59d190e227f27dd5c1e02c247b"
+      },
+      "source": {
+        "authors": [
+          "Esther M. Arkin",
+          "Sándor P. Fekete",
+          "Ferran Hurtado",
+          "Joseph S. B. Mitchell",
+          "Marc Noy",
+          "Vera Sacristán",
+          "Saurabh Sethia"
+        ],
+        "locator": "Problem 66, Partial and Related Results, printed equality",
+        "path": "README.md",
+        "prior_credit": "Arkin and coauthors print this equality in Conjecture 3.4. Their own Lemma 3.2 contradicts it at six points. Ackerman, Aichholzer and Keszegh explicitly revise it. The Lean target retains the printed assertion for disproof.",
+        "revision": "061cbf493be99928764f39598daacc4599938cf7",
+        "sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63"
+      },
+      "state": "ready",
+      "target_digest": "b2244052a8725b12fcfa44489e4197ee5b9f1c59d190e227f27dd5c1e02c247b"
     }
   }
 }

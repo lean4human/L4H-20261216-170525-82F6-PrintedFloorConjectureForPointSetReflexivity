@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "\\rho(n) = \\lfloor n/4 \\rfloor",
+      "id": "suffices",
+      "lean_fragment": "upper66 n (n / 4)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\rho(n) = \\lfloor n/4 \\rfloor",
+      "id": "attains",
+      "lean_fragment": "lower66 n (n / 4)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-061cbf493be99928764f39598daacc4599938cf7",
+  "reading": {
+    "en": {
+      "contribution": "The six-point obstruction separates the literal conjecture from the later rounded interval.",
+      "credit": "Arkin and coauthors print this equality in Conjecture 3.4. Their own Lemma 3.2 contradicts it at six points. Ackerman, Aichholzer and Keszegh explicitly revise it. The Lean target retains the printed assertion for disproof.",
+      "motivation": "Changing the rounding would change the question even at small sizes.",
+      "statement": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it.",
+      "title": "The printed floor conjecture for point set reflexivity"
+    },
+    "zh": {
+      "contribution": "六点反例区分了原等式和后来的上下取整区间。",
+      "credit": "Arkin 等人在猜想 3.4 中印出这个等式。同文引理 3.2 在六点时即与之矛盾。Ackerman、Aichholzer 和 Keszegh 明确修订了猜想。Lean 保留原断言供否证。",
+      "motivation": "即使点数很少，改变取整方式也会改变命题。",
+      "statement": "原猜想断言对所有 $n\\ge 3$ 都有 $\\rho(n)=\\lfloor n/4\\rfloor$。六点情形否定了这个断言。",
+      "title": "点集最小反角数的下取整猜想原式"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-170525-82F6-PrintedFloorConjectureForPointSetReflexivity",
+  "review_scope": {
+    "boundary_cases": "At three points the minimum is zero. The successor wraps around, so both turns incident to the closing edge are counted. General position rules out contacts of a vertex with a nonincident edge.",
+    "correspondence": {
+      "conclusion": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it.",
+      "correspondence": "For example take the origin and the five points (20,0), (0,20), (10,1), (9,9) and (1,10). With the origin fixed first, direct enumeration gives seventy-six crossing orders, forty-two with two reflex vertices and two with three. This falsifies the upper half.",
+      "definitions": "A permutation gives the polygon in cyclic order. Disjoint open edges suffice by general position. The signed area has the sign of the orientation. A turn of opposite sign is reflex. Reversing the order reverses both signs. An upper bound gives one admissible order for every placement. A lower bound exhibits a placement with an admissible order and tests all admissible orders on it.",
+      "hypotheses": "Let $S$ consist of $n\\ge 3$ distinct points of the real plane with no three collinear. A polygonalization is a simple closed polygon visiting each point exactly once and no others as vertices. A reflex vertex has interior angle greater than $\\pi$. Let $\\rho(S)$ minimize the number of reflex vertices over these polygons and $\\rho(n)$ maximize this minimum over all such sets.",
+      "reviewer": "site-review-dHV82fLRQxgpQ71W7MNdNjCyGWWrW9mnKFM9OmA1K-M",
+      "scope": "This is the equality printed in Conjecture 3.4. The later interval conjecture is separate. Lemma 3.2 forces two reflex vertices when there are six points, while the floor is one.",
+      "source_statement": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it."
+    },
+    "dependencies": "Real coordinates, open segments, permutations and the signed shoelace sum.",
+    "domains": "Finite sets of at least three points in the real plane, with injective labels and nonzero determinants for all distinct triples.",
+    "nonvacuity": "Distinct points on a parabola give examples at every size. Radial order about a generic interior point gives a simple polygon since the successive angular gaps are below a half turn.",
+    "preparer": "site-publication-061cbf493be99928764f39598daacc4599938cf7",
+    "reviewer": "site-review-dHV82fLRQxgpQ71W7MNdNjCyGWWrW9mnKFM9OmA1K-M",
+    "source_sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63",
+    "target_digest": "b2244052a8725b12fcfa44489e4197ee5b9f1c59d190e227f27dd5c1e02c247b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Esther M. Arkin",
+      "Sándor P. Fekete",
+      "Ferran Hurtado",
+      "Joseph S. B. Mitchell",
+      "Marc Noy",
+      "Vera Sacristán",
+      "Saurabh Sethia"
+    ],
+    "locator": "Problem 66, Partial and Related Results, printed equality",
+    "path": "README.md",
+    "prior_credit": "Arkin and coauthors print this equality in Conjecture 3.4. Their own Lemma 3.2 contradicts it at six points. Ackerman, Aichholzer and Keszegh explicitly revise it. The Lean target retains the printed assertion for disproof.",
+    "revision": "061cbf493be99928764f39598daacc4599938cf7",
+    "sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63"
+  },
+  "source_digest": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63",
+  "sources": {
+    "README.md": {
+      "sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Convex.Segment\nimport Mathlib.Basic.Real.Basic\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\n\nabbrev Pt66 := ℝ × ℝ\n\ndef turn66 (a b c : Pt66) : ℝ :=\n  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1)\n\ndef general66 {n : ℕ} (p : Fin n → Pt66) : Prop :=\n  Function.Injective p ∧ ∀ i j k, i ≠ j → i ≠ k → j ≠ k → turn66 (p i) (p j) (p k) ≠ 0\n\ndef next66 {n : ℕ} (i : Fin n) : Fin n :=\n  ⟨(i.val + 1) % n, Nat.mod_lt _ (Nat.zero_lt_of_lt i.isLt)⟩\n\ndef simple66 {n : ℕ} (q : Fin n → Pt66) : Prop :=\n  ∀ i j, i ≠ j → Disjoint (openSegment ℝ (q i) (q (next66 i)))\n    (openSegment ℝ (q j) (q (next66 j)))\n\nnoncomputable def twiceArea66 {n : ℕ} (q : Fin n → Pt66) : ℝ :=\n  ∑ i, turn66 (0,0) (q i) (q (next66 i))\n\nnoncomputable def reflex66 {n : ℕ} (q : Fin n → Pt66) : ℕ := by\n  classical\n  exact (Finset.univ.filter fun i =>\n    turn66 (q i) (q (next66 i)) (q (next66 (next66 i))) * twiceArea66 q < 0).card\n\ndef upper66 (n k : ℕ) : Prop :=\n  ∀ p : Fin n → Pt66, general66 p → ∃ σ : Equiv.Perm (Fin n),\n    simple66 (p ∘ σ) ∧ reflex66 (p ∘ σ) ≤ k\n\ndef lower66 (n k : ℕ) : Prop :=\n  ∃ p : Fin n → Pt66, general66 p ∧ ∃ σ : Equiv.Perm (Fin n),\n    simple66 (p ∘ σ) ∧ ∀ τ : Equiv.Perm (Fin n),\n      simple66 (p ∘ τ) → k ≤ reflex66 (p ∘ τ)\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 3 ≤ n → upper66 n (n / 4) ∧ lower66 n (n / 4)",
+    "state": "preparing",
+    "target_digest": "b2244052a8725b12fcfa44489e4197ee5b9f1c59d190e227f27dd5c1e02c247b"
+  },
+  "target_id": "proposition"
+}

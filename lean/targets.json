@@ -9,5 +9,39 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-170525-82F6-PrintedFloorConjectureForPointSetReflexivity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b2244052a8725b12fcfa44489e4197ee5b9f1c59d190e227f27dd5c1e02c247b",
+      "source": {
+        "revision": "061cbf493be99928764f39598daacc4599938cf7",
+        "path": "README.md",
+        "sha256": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63",
+        "authors": [
+          "Esther M. Arkin",
+          "Sándor P. Fekete",
+          "Ferran Hurtado",
+          "Joseph S. B. Mitchell",
+          "Marc Noy",
+          "Vera Sacristán",
+          "Saurabh Sethia"
+        ],
+        "locator": "Problem 66, Partial and Related Results, printed equality",
+        "prior_credit": "Arkin and coauthors print this equality in Conjecture 3.4. Their own Lemma 3.2 contradicts it at six points. Ackerman, Aichholzer and Keszegh explicitly revise it. The Lean target retains the printed assertion for disproof."
+      },
+      "reading": {
+        "en": {
+          "statement": "The printed conjecture asserts $\\rho(n)=\\lfloor n/4\\rfloor$ for all $n\\ge 3$. The six-point case refutes it.",
+          "title": "The printed floor conjecture for point set reflexivity",
+          "value": "The six-point obstruction separates the literal conjecture from the later rounded interval."
+        },
+        "zh": {
+          "statement": "原猜想断言对所有 $n\\ge 3$ 都有 $\\rho(n)=\\lfloor n/4\\rfloor$。六点情形否定了这个断言。",
+          "title": "点集最小反角数的下取整猜想原式",
+          "value": "六点反例区分了原等式和后来的上下取整区间。"
+        }
+      }
+    }
+  }
 }

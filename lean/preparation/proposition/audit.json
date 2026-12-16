@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "六点时阈值为一，而原表给出最坏值为二。",
+      "clause": "suffices",
+      "conclusion": "每组最少反角不得超过点数除四的整数部分。",
+      "definitions": "上界计算闭合排列内角大于平角的顶点个数。",
+      "dependencies": "原版引理三点二及表一支持直接反例的先前解答标注。",
+      "hypotheses": "目标对点集不附加凸位置或特定凸包大小限制。",
+      "nonvacuity": "三内点六点构造本身能成简单多边形但达不到该界。",
+      "quantifiers": "对所有至少三点的规模及每组一般位置点列要求可行次序。",
+      "scope_and_credit": "忠实保留原猜想供否证，后来的区间上界另有表述。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "六点需要至少两处反角也满足至少一处的要求。",
+      "clause": "attains",
+      "conclusion": "每个规模都有人为构造的点集使最小值不小于阈值。",
+      "definitions": "下界中的可行排列和全称排列允许取不同的次序。",
+      "dependencies": "下界来自同版推论三点三，不依赖被反驳的上界。",
+      "hypotheses": "三个以上或恰好三个互异点且不存在共线三元组。",
+      "nonvacuity": "四点包含一个凸包内点的情形给出非零下界。",
+      "quantifiers": "分别对各规模选取点列并量化其全部简单排列。",
+      "scope_and_credit": "与上界合并才是原等式，依旧保留了下取整方向。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4a8343926a776f3b18d149c866504649603ed5949e1df4d4fc8b81772413bc61",
+  "repository": "lean4human/L4H-20261216-170525-82F6-PrintedFloorConjectureForPointSetReflexivity",
+  "reviewer_operation": "site-review-dHV82fLRQxgpQ71W7MNdNjCyGWWrW9mnKFM9OmA1K-M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "这里核验纸面猜想原式与命题的对应，不要求猜想本身为真。两个方向均使用同一个向下取整阈值。六点反例否定全称上界，后续修订为上下取整区间的版本不能取代所选原文。",
+  "source_digest": "ec4d457344dc81a5c00cf3e739b3bf2dffdf21f67427eccf0ca59c4bf271cb63",
+  "target_id": "proposition"
+}
